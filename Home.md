@@ -1,1 +1,1 @@
-Welcome to the ChessVariant wiki! This wiki contains information about gameplay including the rules of play and information about the development of new features.
+Welcome to the ChessVariant wiki! This wiki contains information about gameplay including the rules of play and information about the development of new features. The latest version of Chess360 can be played at [https://ca1eb3.github.io/Chess360/](https://ca1eb3.github.io/Chess360/)
