@@ -1,13 +1,13 @@
-### Object:
+### Object
 Capture your opponent's Overseer (The piece denoted by a circle with a + (plus) sign in it). If insufficient material remains on the board, it is a draw.
 
-### Game Board:
+### Game Board
 The game board consists of 96 alternately colored tiles split into 12 Sectors A through L and each sector split into 8 indices 1 through 8. If the board were a clock Sector A is between 12 and 1 O'Clock with sectors continuing clockwise. The inner most index of the board is index 1.
 
-### Gameplay:
+### Gameplay
 White begins the game and each player makes one move per turn.
 
-### Movement:
+### Movement
 There are three basic move patterns: Forward/Backwards (along the indices), Radial (along the sectors), or Diagonal (proportionally along sectors and indices). Each piece uses some combination of these three movepatterns along with special rules to define its moveset. Capturing is done by landing on the same space as an opposing piece.
 
 **Barricade**: Denoted by the solid circle, moves forward/backward 1 space or radial 1 space. Barricades are a purely defensive piece and can not be attacked. In addition Barricades can not be destroyed by your opponent. 
