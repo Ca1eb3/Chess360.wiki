@@ -31,12 +31,12 @@ The final 3 bits encode the piece type occupying the tile as follows:
 
 # Evaluation Model
 A possible evaluation model will use tanh function to map each 484-bit state into a board valuation between -1.0 and 1.0. The first model will focus on 3 main criteria: Piece/Trade values, Check state, and Checkmate state. If the board is in a checkmate state the valuation will be +-1.0 or draw state 0.0. Else a possible valuation criteria is as follows:
-Check +-.2
-Soldier .02
-Captain .04
-General .06
-Pilot .10
-Commander .16
-Overseer and Barricade Unvalued
+* Check +-.2
+* Soldier .02
+* Captain .04
+* General .06
+* Pilot .10
+* Commander .16
+* Overseer and Barricade Unvalued
 
 Using this evaluation model the AI will favor Checkmate positions, then positions that put the opponent into check, then positions that capture high-value pieces. With this model if none of these positions exist the model does not contain sufficient valuation criteria to differentiate between two board states of equal valuation. This model also isn't sufficient for the AI to choose moves that won't lead to worse board states later on. These are things to consider when developing future models.
